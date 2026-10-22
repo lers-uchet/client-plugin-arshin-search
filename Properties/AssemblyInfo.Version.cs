@@ -1,0 +1,4 @@
+﻿using System.Reflection;
+
+[assembly: AssemblyVersion("3.67.0")]
+[assembly: AssemblyFileVersion("3.67.0")]
