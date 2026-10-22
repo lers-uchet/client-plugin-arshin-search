@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/Framework/">
+    <Project Path="../../Framework/Lers.Plugins.Attributes/Lers.Plugins.Attributes.csproj" />
+    <Project Path="../../Framework/Lers.Plugins/Lers.Plugins.csproj" />
+    <Project Path="../../Framework/Lers.System/Lers.System.csproj" />
+    <Project Path="../../Framework/Lers.UI/Lers.UI.csproj" />
+  </Folder>
+  <Project Path="ArshinSearch.build.csproj" />
+</Solution>
